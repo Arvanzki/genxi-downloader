@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GENXI DOWNLOADER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">GENXI<span>DL</span></div>
+    <div class="menu">☰</div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="badge">✦ ALL SOCIAL MEDIA DOWNLOADER</div>
+
+        <h1>Download Media<br>
+        <span>Lebih Mudah.</span></h1>
+
+        <p>Unduh media favoritmu dari berbagai platform
+        dalam satu tempat.</p>
+
+        <div class="input-box">
+            <input type="url" id="url"
+            placeholder="Tempel link media di sini...">
+            <button onclick="downloadMedia()">DOWNLOAD</button>
+        </div>
+
+        <div id="message"></div>
+        
+<div id="preview" class="preview" style="display:none;">
+    <div class="preview-header">
+        <span>MEDIA PREVIEW</span>
+        <span class="status">LINK VALID</span>
+    </div>
+
+    <div class="preview-content">
+        <div class="preview-icon">🎬</div>
+        <h3 id="platformName">Platform</h3>
+        <p id="mediaInfo">Menunggu informasi media...</p>
+    </div>
+
+    <button id="downloadBtn" disabled>
+        DOWNLOAD MEDIA
+    </button>
+
+    <p class="preview-note">
+        Download tersedia setelah layanan media terhubung.
+    </p>
+</div>
+
+    </section>
+
+    <section class="platforms">
+        <h2>Pilih Platform</h2>
+
+        <div class="grid">
+            <div class="card">
+                <div class="icon">📸</div>
+                <h3>Instagram</h3>
+                <p>Story & Reels</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎵</div>
+                <h3>TikTok</h3>
+                <p>Video Downloader</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">📘</div>
+                <h3>Facebook</h3>
+                <p>Video Downloader</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">▶️</div>
+                <h3>YouTube</h3>
+                <p>Media yang diizinkan</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">𝕏</div>
+                <h3>Twitter / X</h3>
+                <p>Media Downloader</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <h3>GENXI DOWNLOADER</h3>
+    <p>© 2026 GENXI. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
